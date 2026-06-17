@@ -1,4 +1,8 @@
-package goerrors
+package hxerrors
+
+import (
+	"github.com/tudorhulban/hxhelpers"
+)
 
 type ErrContextValueNotFound struct {
 	ValueCtx string
@@ -7,7 +11,7 @@ type ErrContextValueNotFound struct {
 }
 
 func (e ErrContextValueNotFound) Error() string {
-	return sprintf(
+	return hxhelpers.Sprintf(
 		"value %s not found in context",
 		e.ValueCtx,
 	)

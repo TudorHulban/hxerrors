@@ -1,4 +1,4 @@
-package goerrors
+package hxerrors
 
 const (
 	OSExitForConfigurationIssues        = 1
@@ -8,10 +8,12 @@ const (
 	OSExitForServiceIssues              = 5
 	OSExitForApplicationIssues          = 6
 	OSExitForFileOperationsIssues       = 7
-	OSExitForGRPCIssues                 = 8
-	OSExitForFixtureIssues              = 9
-	OSExitForWebServerIssues            = 10
-	OSExitForControllerIssues           = 11
-	OSExitForLoggingIssues              = 12
-	OSExitForInfrastructureIssues       = 13
+	OSExitForTCPIssues                  = 8
+	OSExitForGRPCIssues                 = 9
+	OSExitForConnectivityIssues         = 10
+	OSExitForFixtureIssues              = 11
+	OSExitForWebServerIssues            = 12
+	OSExitForControllerIssues           = 13
+	OSExitForLoggingIssues              = 14
+	OSExitForInfrastructureIssues       = 15
 )

@@ -1,8 +1,10 @@
-package goerrors
+package hxerrors
 
 import (
 	"fmt"
 	"strings"
+
+	"github.com/tudorhulban/hxhelpers"
 )
 
 type ErrService struct {
@@ -97,7 +99,7 @@ type ErrServiceValidationNoUpdates struct {
 const areaErrServiceValidationNoUpdates = "Service-Validation-NoUpdates"
 
 func (e ErrServiceValidationNoUpdates) Error() string {
-	return sprintf("Area: %s", areaErrServiceValidationNoUpdates) +
+	return hxhelpers.Sprintf("Area: %s", areaErrServiceValidationNoUpdates) +
 		_space +
 		"Caller: " + e.Caller
 }

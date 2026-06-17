@@ -1,4 +1,4 @@
-package goerrors
+package hxerrors
 
 import (
 	"strings"

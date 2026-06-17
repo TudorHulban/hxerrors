@@ -1,4 +1,4 @@
-package goerrors
+package hxerrors
 
 const _space = " "
 
