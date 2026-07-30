@@ -1,19 +1,19 @@
 package hxerrors
 
 const (
-	OSExitForConfigurationIssues        = 1
-	OSExitForDatabaseIssues             = 2
-	OSExitForRepositoryIssues           = 3
-	OSExitForRepositoryMigrationsIssues = 4
-	OSExitForServiceIssues              = 5
-	OSExitForApplicationIssues          = 6
-	OSExitForFileOperationsIssues       = 7
-	OSExitForTCPIssues                  = 8
-	OSExitForGRPCIssues                 = 9
-	OSExitForConnectivityIssues         = 10
-	OSExitForFixtureIssues              = 11
-	OSExitForWebServerIssues            = 12
-	OSExitForControllerIssues           = 13
-	OSExitForLoggingIssues              = 14
-	OSExitForInfrastructureIssues       = 15
+	OSExitForConfigurationIssues        = 10
+	OSExitForDatabaseIssues             = 11
+	OSExitForRepositoryIssues           = 12
+	OSExitForRepositoryMigrationsIssues = 13
+	OSExitForServiceIssues              = 14
+	OSExitForApplicationIssues          = 15
+	OSExitForFileOperationsIssues       = 16
+	OSExitForTCPIssues                  = 17
+	OSExitForGRPCIssues                 = 18
+	OSExitForConnectivityIssues         = 19
+	OSExitForFixtureIssues              = 20
+	OSExitForWebServerIssues            = 21
+	OSExitForControllerIssues           = 22
+	OSExitForLoggingIssues              = 23
+	OSExitForInfrastructureIssues       = 24
 )
